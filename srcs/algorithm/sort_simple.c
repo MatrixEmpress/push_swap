@@ -24,7 +24,9 @@ static void move_min_to_top(t_list **a)
     size = ft_lstsize(*a);
     while (*a != min)
     {
-        if (pos <= size / 2)
+        if (pos == 1)
+            sa(a);
+        else if (pos <= size / 2 && pos != 1)
             ra(a);
         else
             rra(a);
