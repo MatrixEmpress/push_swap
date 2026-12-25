@@ -4,7 +4,7 @@ To test and simulate your teamwork with **standard Git** (locally on your machin
 
 ---
 
-##Option 1: Test together using a private GitHub repository 
+## Option 1: Test together using a private GitHub repository 
 
 This is the most realistic way to practice collaborating together before your official submission.
 
