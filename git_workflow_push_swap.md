@@ -11,7 +11,7 @@ This is the most realistic way to practice collaborating together before your of
 ### 1. Create the test repository (user1)
 
 1. Go to GitHub and create a new **Private** repository (e.g., `push_swap_test`).
-2. Go to **Settings** > **Collaborators** > **Add people** and invite **Yahya**'s GitHub account.
+2. Go to **Settings** > **Collaborators** > **Add people** and invite **user2**'s GitHub account.
 3. Clone the empty repository to your computer:
 
 ```bash
